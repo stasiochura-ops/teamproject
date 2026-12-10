@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Що приготувати?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Що приготувати?</h1>
+    <p>Додай продукти, які в тебе є, і ми підберемо рецепти.</p>
+
+    <div class="form">
+      <input id="product" list="products" placeholder="Продукт, наприклад: яйця">
+      <datalist id="products"></datalist>
+      <input id="weight" type="number" min="1" placeholder="Вага, г">
+      <button id="addBtn">Додати</button>
+    </div>
+
+    <ul id="list"></ul>
+
+    <button id="findBtn">Знайти рецепти</button>
+    <section id="results"></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
