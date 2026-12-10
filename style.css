@@ -17,7 +17,7 @@ a:focus-visible { outline: 3px solid var(--orange); outline-offset: 5px; }
   display: grid;
   place-items: center;
   color: #fff8ee;
-  background-color: #583825;
+  background-color: #583826;
   background-image: linear-gradient(to bottom, rgba(25,17,10,.58), rgba(25,17,10,.38) 60%, #f5ebdd 100%), url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=2200&q=85');
   background-position: center;
   background-size: cover;
